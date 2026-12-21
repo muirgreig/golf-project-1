@@ -7,13 +7,14 @@
   --secondary-font: "Inter", sans-serif;
 }
 
+/* Hero Image */
 #main-image {
   background-image: url("../images/background-image.png");
   background-size: cover;
   background-position: center;
   min-height: 60vh;
 }
-
+/* Navbar */
 #navbar-logo {
     max-height: 50px;
 }
