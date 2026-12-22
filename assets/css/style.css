@@ -54,6 +54,15 @@ body {
     max-height: 40px;
 }
 
+/* Facilities Section */
+
+.card-img-top {
+    height: 280px;
+    object-fit: cover;
+}
+
+
+
 
 #contact {
   background-color: var(--primary-color)
@@ -65,7 +74,7 @@ body {
 }
 
 /* Media Queries */
-/* Social link top bar only appear on medium screens and up */
+/* Title to disappear on smaller screens */
 
 @media screen and (max-width: 431px) {
   #h1-title {
@@ -73,7 +82,7 @@ body {
       }
 
   }
-
+/* Social link top bar only appear on medium screens and up */
 @media screen and (min-width: 768px) {
   #socialbar-top{
       display: block;
