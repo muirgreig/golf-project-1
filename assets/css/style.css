@@ -1,10 +1,34 @@
 /* Google Fonts*/
 @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Macondo&family=Oswald:wght@200..700&display=swap');
 
+
+
+/* Background-Colours */
+/* Dark Blue: #2596be, rgb(37, 150, 190) , hsl(196, 67%, 45%); Colour */
+/* Light Blue: #82b8f9, rgb(130, 184, 249) , hsl(213, 91%, 74%); Colour */   
+
+/* Font-Colours */
+/* Dark Green: #4c591c, rgb(76, 89, 28) , hsl(73, 52%, 23%); Colour */
+
+
 /* CSS Variables */
 :root {
   --primary-font: "Arimo", sans-serif;
   --secondary-font: "Inter", sans-serif;
+  --primary-color: #2596be; 
+  --secondary-color: #82b8f9; 
+}
+
+body {
+  font-family: var(--primary-font);
+  color: #4c591c;
+}
+
+
+/* Social Media Links */
+#socialbar-top {
+    background-color: rgb(184, 181, 92);
+    color: white;
 }
 
 /* Hero Image */
@@ -17,4 +41,26 @@
 /* Navbar */
 #navbar-logo {
     max-height: 50px;
+}
+
+.nav-link {
+    font-family: var(--primary-font);
+    color: #4c591c;
+}
+
+.navbar-toggler {
+    background-color: rgb(184, 181, 92);
+}
+
+/* Social link top bar hidden on small screens*/
+#socialbar-top {
+  display: none;
+}
+
+/* Media Queries */
+/* Social link top bar only appear on medium screens and up */
+@media screen and (min-width: 768px) {
+  #socialbar-top{
+      display: block;
+  }
 }
