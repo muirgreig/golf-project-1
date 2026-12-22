@@ -61,6 +61,12 @@ body {
     object-fit: cover;
 }
 
+#facilities {
+  padding: 7px 7px;
+}
+
+/* Contact Section */
+
 #contact {
   background-color: var(--primary-color);
 }
