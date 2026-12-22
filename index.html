@@ -27,23 +27,23 @@
 </head>
 <!--Social Media Links-->
 <div id="socialbar-top" class="social-links text-end">
-  <a href="https://www.instagram.com" target="_blank" aria-label="Visit our Instagram page (opens in a new tab)"
+  <a href="https://www.instagram.com" target="_blank" aria-label="Visit our Instagram page (opens new tab)"
     rel="noopener"><i class="fa-brands fa-instagram"></i></a>
-  <a href="https://www.facebook.com" target="_blank" aria-label="Visit our Facebook page (opens in a new tab)"
+  <a href="https://www.facebook.com" target="_blank" aria-label="Visit our Facebook page (opens new tab)"
     rel="noopener"><i class="fa-brands fa-square-facebook"></i></a>
-  <a href="https://www.tiktok.com" target="_blank" aria-label="Visit our Tik Tok (opens in a new tab)" rel="noopener"><i
-      class="fa-brands fa-tiktok"></i></a>
-  <a href="https://www.threads.com" target="_blank" aria-label="Visit our threads feed (opens in a new tab)"
-    rel="noopener"><i class="fa-brands fa-threads"></i></a>
+  <a href="https://www.X.com" target="_blank" aria-label="Visit our X page (opens new tab)" rel="noopener"><i
+      class="fa-brands fa-x-twitter"></i></a>
 </div>
 
+<!-- body class working with mt-autoso footer stays at bottom-->
 <body class="d-flex flex-column min-vh-100">
-
-  <nav id="navbar" class="navbar navbar-expand-md">
+<!--Navigation Bar-->
+  <nav id="navbar" class="navbar navbar-expand-sm">
     <div class="container-fluid">
       <a class="navbar-brand" href="index.html">
         <img id="navbar-logo" src="assets/images/apple-touch-icon.png" alt="Fairmile golf logo">
       </a>
+      <h1 id="h1-title" class="display-6 text-start">Fairmile Golf Academy</h1>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
         aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
@@ -51,34 +51,81 @@
       <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
         <div class="navbar-nav ms-auto text-end">
           <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-          <a class="nav-link" href="#">Features</a>
+          <a class="nav-link" href="#">Facilities</a>
           <a class="nav-link" href="#">Lessons</a>
-          <a class="nav-link" href="#">Contact</a>
+          <a class="nav-link" href="#contact">Contact</a>
         </div>
       </div>
     </div>
   </nav>
 
 
-  <!--Header and main hero image-->
+  <!--Header main hero image-->
   <header id="main-image">
     </div>
   </header>
 
-
-
-
-
-
   <!--Main Content-->
   <main>
+    
+
+    <!--Facilities Content-->
+    <section id="facilities" class="container section mt-3">
+      <div class="row">
+        <div class="col-12 text-center">
+    <h2 class="display-6">Facilities</h2>
+        </div>
+    <div class="card-group">
+      <div class="card">
+        <img src="..." class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional
+            content. This content is a little bit longer.</p>
+          <p class="card-text"><small class="text-body-secondary">To be confirmed</small></p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="..." class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+          <p class="card-text"><small class="text-body-secondary">To be confirmed</small></p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="..." class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional
+            content. This card has even longer content than the first to show that equal height action.</p>
+          <p class="card-text"><small class="text-body-secondary">To be confirmed</small></p>
+        </div>
+      </div>
+    </div>
+    </section>
+
+
+
 
 
   </main>
 
 
+  <!-- Footer Section-->
+  <!-- mt-auto working with above class so footer stays at bottom-->
+  <footer id="contact" class="mt-auto text-end">
+    <div class="social-links">
+      <a href="https://www.instagram.com" target="_blank" aria-label="Visit our Instagram page (opens new tab)"
+        rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.facebook.com" target="_blank" aria-label="Visit our Facebook page (opens new tab)"
+        rel="noopener"><i class="fa-brands fa-square-facebook"></i></a>
+      <a href="https://www.X.com" target="_blank" aria-label="Visit our X page (opens new tab)" rel="noopener"><i
+          class="fa-brands fa-x-twitter"></i></a>
+    </div>
 
 
+  </footer>
 
 
 
@@ -88,11 +135,30 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
     crossorigin="anonymous"></script>
+
   <!-- Font Awesome -->
   <script src="https://kit.fontawesome.com/ba5c27b99d.js" crossorigin="anonymous"></script>
 
-
-
+  <script>
+    document
+      .querySelectorAll(".navbar-collapse .nav-link")
+      .forEach((link) => {
+        link.addEventListener("click", function (e) {
+          let section = document.querySelector(e.target.getAttribute("href"));
+          if (section) {
+            e.preventDefault(); // Prevent default anchor click behavior
+            let navbarHeight = document.querySelector(".navbar-toggler").offsetHeight;
+            window.scroll({
+              top: section.offsetTop - navbarHeight, // Adjust for navbar height
+              behavior: "smooth",
+            });
+            document
+              .querySelector(".navbar-collapse")
+              .classList.remove("show"); // Collapse navbar
+          }
+        });
+      });
+  </script>
 </body>
 
 </html>
