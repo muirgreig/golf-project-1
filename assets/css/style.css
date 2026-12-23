@@ -54,6 +54,13 @@ body {
     max-height: 40px;
 }
 
+/* About Section */
+#about {
+  min-height: auto;
+  display: flex;
+  align-items: center;
+}
+
 /* Facilities Section */
 
 .card-img-top {
