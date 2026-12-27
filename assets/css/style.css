@@ -84,6 +84,13 @@ body {
   background-color: var(--primary-color);
 }
 
+/* Contact Section not footer */
+#contact-info h3 {
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+
+
 /* Booking page */
 #lesson-date {
   max-width: 220px;
