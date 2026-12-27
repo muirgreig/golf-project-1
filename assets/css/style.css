@@ -19,11 +19,17 @@
   --secondary-color: #4c591c; 
 }
 
+/* Global Styles */
 body {
   font-family: var(--primary-font);
   color: var(--secondary-color)
 }
 
+/* Button Styles */
+.btn-primary {
+  background-color: var(--primary-color);
+  color: blue;
+}
 
 /* Social Media Links */
 #socialbar-top {
@@ -76,6 +82,11 @@ body {
 
 #contact {
   background-color: var(--primary-color);
+}
+
+/* Booking page */
+#lesson-date {
+  max-width: 220px;
 }
 
 /* Social link top bar hidden on small screens*/

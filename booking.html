@@ -83,30 +83,28 @@
         </div>
     </header>
 
-    <!--Main Bookinf form section-->
-
     <!-- Booking inquiry form section -->
     <section id="booking-form" class="container section">
         <div class="row justify-content-center">
             <div class="col-12 col-md-8">
-                <form>
+                <form action="success.html" method="GET">
                     <div class="row">
                         <div class="col-12 col-lg-6 mb-3">
                             <label for="name" class="form-label">Name</label>
-                            <input class="form-control" id="name" placeholder="Full Name" required>
+                            <input class="form-control" id="name" type="text" placeholder="Full Name" required>
                         </div>
                         <div class="col-12 col-lg-6 mb-3">
                             <label for="email" class="form-label">Email</label>
-                            <input class="form-control" id="email" placeholder="name@example.com" required>
+                            <input class="form-control" id="email" type="email" placeholder="name@example.com" required>
                         </div>
                         <div class="col-12 col-lg-6 mb-3">
                             <label for="phone" class="form-label">Phone number</label>
-                            <input class="form-control" id="phone" required>
+                            <input class="form-control" id="phone" type="number" required>
                         </div>
                         <div class="col-12 col-lg-6 mb-3">
                             <label for="event-type" class="form-label">Lesson type</label>
                             <select id="event-type" class="form-select" required>
-                                <option selected>Choose</option>
+                                <option value="" selected>Choose</option>
                                 <option value="Driving">Driving</option>
                                 <option value="Irons">Irons</option>
                                 <option value="Putting">Putting</option>
@@ -116,7 +114,7 @@
                             <div class="form-field col-12 col-lg-4 mb-3">
                             <div class="form-field">
                                 <label for="datepicker2" class="form-label">Lesson date</label>
-                                <input type="date" class="form-control w-12" id="datepicker2" data-bs-locale="en-US" data-bs-date-format='{"day":"2-digit","month":"2-digit","year":"numeric"}' aria-describedby="datepicker2Help" data-bs-toggle="datepicker" autocomplete="off" placeholder="DD/MM/YYYY" required>
+                                <input type="date" class="form-control w-12" id="lesson-date" data-bs-locale="en-US" data-bs-date-format='{"day":"2-digit","month":"2-digit","year":"numeric"}' aria-describedby="datepicker2Help" data-bs-toggle="datepicker" autocomplete="off" placeholder="DD/MM/YYYY" required>
                             </div>
                             </div>
                             <div class="text-end">
