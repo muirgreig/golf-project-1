@@ -25,7 +25,7 @@ body {
   color: var(--secondary-color)
 }
 
-h1 h2 {
+h2 {
     padding: 0 5px;
 
 }
@@ -34,6 +34,12 @@ h1 h2 {
 .btn-primary {
   background-color: var(--primary-color);
   color: blue;
+}
+
+.custom-button {
+    background-color: var(--primary-color);
+    color: blue;
+    padding: 1.5%;
 }
 
 /* Social Media Links */
@@ -80,7 +86,8 @@ h1 h2 {
 }
 
 #facilities {
-  padding: 7px 7px;
+  padding: 0;
+  width: 100%;
 }
 
 /* Contact Section */
