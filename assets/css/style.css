@@ -25,9 +25,17 @@ body {
   color: var(--secondary-color)
 }
 
-h2 {
-    padding: 0 5px;
+#h1-title {
+  text-decoration: none;
+}
 
+h1, h2 {
+    text-decoration: underline;
+}
+
+#edin-pic {
+    max-width: 100%;
+    height: auto;
 }
 
 /* Button Styles */
@@ -78,16 +86,15 @@ h2 {
   padding: 5px 5px;
 }
 
+h2.card-title {
+  padding-bottom: 5px;
+}
+
 /* Facilities Section */
 
 .card-img-top {
     height: 280px;
     object-fit: cover;
-}
-
-#facilities {
-  padding: 0;
-  width: 100%;
 }
 
 /* Contact Section */
