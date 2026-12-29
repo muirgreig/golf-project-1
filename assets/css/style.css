@@ -89,6 +89,11 @@ h1, h2 {
   padding: 5px 5px;
 }
 
+#about .card-title {
+  text-align: center;
+  padding: 25px;
+}
+
 h2.card-title {
   padding-bottom: 5px;
 }
