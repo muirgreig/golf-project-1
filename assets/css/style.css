@@ -22,7 +22,11 @@
 /* Global Styles */
 body {
   font-family: var(--primary-font);
-  color: var(--secondary-color)
+  color: var(--secondary-color);
+}
+.card {
+  font-family: var(--primary-font);
+  color: var(--secondary-color);
 }
 
 #h1-title {
@@ -97,6 +101,12 @@ h2.card-title {
     object-fit: cover;
 }
 
+.facility-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
 /* Footer/Contact Section */
 
 #contact {
@@ -108,7 +118,7 @@ h2.card-title {
 
 /* Booking page */
 #lesson-date {
-  max-width: 220px;
+  max-width: 220px; 
 }
 
 /* Social link top bar hidden on small screens*/
