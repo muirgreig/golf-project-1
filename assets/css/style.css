@@ -51,7 +51,6 @@ h1, h2 {
 .custom-button {
     background-color: var(--primary-color);
     color: blue;
-    padding: 1.5%;
 }
 
 /* Social Media Links */
@@ -111,7 +110,7 @@ h2.card-title {
 
 #contact {
   background-color: var(--primary-color);
-  font-size: clamp(1.5rem, 2vw, 5rem);
+  font-size: clamp(1.5rem, 1vw, 5rem);
   justify-content: space-evenly;
 }
 
