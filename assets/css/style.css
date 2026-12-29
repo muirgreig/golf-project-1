@@ -97,16 +97,12 @@ h2.card-title {
     object-fit: cover;
 }
 
-/* Contact Section */
+/* Footer/Contact Section */
 
 #contact {
   background-color: var(--primary-color);
-}
-
-/* Contact Section not footer */
-#contact-info h3 {
-    text-transform: uppercase;
-    text-decoration: underline;
+  font-size: clamp(1.5rem, 2vw, 5rem);
+  justify-content: space-evenly;
 }
 
 
@@ -118,6 +114,12 @@ h2.card-title {
 /* Social link top bar hidden on small screens*/
 #socialbar-top {
   display: none;
+}
+
+/* Contact Section not footer */
+#contact-info h3 {
+    text-transform: uppercase;
+    text-decoration: underline;
 }
 
 /* Media Queries */
