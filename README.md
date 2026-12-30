@@ -1,6 +1,6 @@
 # golf-project-1
 
-## Mocks
+### Mocks
 
 ### Overview
 Fairmile Golf Academy is a fully responsive website designed for golfers of all ages and abilities to access lessons, fictionally situated in the city of Edinburgh Scotland but to be accessed by users anywhere. 
@@ -22,7 +22,7 @@ Overall design for the website is to be completly responsive across all devices 
 - **Business Goals**: 
     - Encourage visitors to browse facilities and lessons.
     - Make contact details and social links easy accessible to encourage conversion.
-    - Convert traffic into data submissions/enquiries easily.
+    - Convert traffic into data booking submissions/enquiries easily.
 
 - **Target Audience**: 
     - Beginners, intermediate or advanced skillset users. 
@@ -30,9 +30,23 @@ Overall design for the website is to be completly responsive across all devices 
     - No target age limit for visitors - contact to cater for all with traditional avenues (Phone, email) or social media links.
 
 2. User Stories:
-    - As a visitor I want to be able to find information regarding what the academy is and who it relates to. 
+    - As a visitor I want to be able to find information about what the academy is and who it relates to. 
     - As a visitor I want to be able to find key details of facilities on offer and types of lessons available.
     - As a visitor I want to be able to find every type of contact information easily.
     - As a potential customer I want to be able to find the specific lesson that can help me improve.
-    - As a potential customer I want to be able to access and fill in enquiry form on all devices. 
-    
+    - As a potential customer I want to be able to access and fill in booking form on all devices. 
+
+### Wireframes
+
+
+### Typography
+
+I used Google fonts site to obtain the 2 sources required for the text on all pages. Both provide a sharp yet subtle professional that elevates the site style. 
+  - **Primary font**: Arimo.
+  - **Secondary font**: Inter.
+  - Both had sans-serif as back-up font.
+
+### Colour Scheme
+The palette comes from the greens and blues of the course photography of hero page and the logo used on site and is stored as CSS variables. An additional darker blue I used to highlight engagement of book CTAs on pages. 
+
+### Additional goals
