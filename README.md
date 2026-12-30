@@ -65,7 +65,7 @@ The palette colours derive from the shades of greens and colours on the course p
 ![Navigation bar](readme-assets/nav-bar.png)
 - Traditional contact information at bottom of screen, displayed just above the footer.
 - Sticky footer contains social links also, alsways sits at bottom of page and appears on all device sizes. 
-
+![Contact-footer](readme-assets/contact:footer.png)
 
 
 
