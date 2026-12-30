@@ -47,8 +47,11 @@ I used Google fonts site to obtain the 2 sources required for the text on all pa
   - Both had sans-serif as back-up font.
 
 ### Colour Scheme
-The palette comes from the greens and blues of the course photography of hero page and the logo used on site and is stored as CSS variables. An additional darker blue I used to highlight engagement of book CTAs on pages. 
+The palette colours derive from the shades of greens and colours on the course photography of the hero image and the logo used on index page and is stored as CSS variables.
 
-![Colour](readme-assets/Colours.png)
+![Colour](readme-assets/Colours-1.png)
+
+- An additional darker blue I used to highlight engagement of book CTAs on pages. 
+- An additional darker blue colour which is default of Bootstrap I used to highlight engagement of book CTAs on pages.
 
 ### Additional goals
