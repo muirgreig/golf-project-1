@@ -41,7 +41,7 @@ Overall design for the website is to be completly responsive across all devices 
 
 ### Typography
 
-I used Google fonts site to obtain the 2 sources required for the text on all pages. Both provide a sharp yet subtle professional that elevates the site style. 
+I used Google fonts site to obtain the 2 sources required for the text on all pages. Both provide a sharp yet subtle professional look that elevates the sites style. 
   - **Primary font**: Arimo.
   - **Secondary font**: Inter.
   - Both had sans-serif as back-up font.
@@ -51,7 +51,30 @@ The palette colours derive from the shades of greens and colours on the course p
 
 ![Colour](readme-assets/Colours-1.png)
 
-- An additional darker blue I used to highlight engagement of book CTAs on pages. 
-- An additional darker blue colour which is default of Bootstrap I used to highlight engagement of book CTAs on pages.
+- The standard white colour is used as the basic colour of the website canvas.  
+- The primary colour is used to highlight the outer edges of the site, utilised in top, bottom banners and as the filler colour in buttons. Using this light colour also emphasises the blue social links.
+- The secondaty darker shade of green is used across all text on site excluding buttons. The darker green carries the initial feeling of the hero image on the index throughout and keeps styling consistent and coherent throughout. 
+- An additional darker blue colour which is default colour on Bootstrap, I used to highlight engagement of book CTA buttons on pages.
+
+### Features
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Additional goals
+- Lesson page extra: Each book now button on individual cards will take you to the booking page with that lesson already highlighted in drop-down menu that would improve efficiency.
+- Coaches page: A page identifying coaches associated with academy and their experience.
+- Gallery/video page : A page dedicated to action shots of lessons and video of the academy centre.
+- Testimonials: Page dedicated to customers and their experiences.
