@@ -27,4 +27,12 @@ Overall design for the website is to be completly responsive across all devices 
 - **Target Audience**: 
     - Beginners, intermediate or advanced skillset users. 
     - Anyone looking to improve or begin their journey into the sport. 
-    - No age limit for visitors - contact with traditional avenues (Phone, email) or social media links.
+    - No target age limit for visitors - contact to cater for all with traditional avenues (Phone, email) or social media links.
+
+2. User Stories:
+    - As a visitor I want to be able to find information regarding what the academy is and who it relates to. 
+    - As a visitor I want to be able to find key details of facilities on offer and types of lessons available.
+    - As a visitor I want to be able to find every type of contact information easily.
+    - As a potential customer I want to be able to find the specific lesson that can help me improve.
+    - As a potential customer I want to be able to access and fill in enquiry form on all devices. 
+    
