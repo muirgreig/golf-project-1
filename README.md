@@ -12,4 +12,19 @@ Overall design for the website is to be completly responsive across all devices 
 
 1. Design and Planning-
 
-    **Goals**: To design a professional looking, friendly user experience for visitors on site that provides essential information on services available and easy access to submit user details. 
+- **Overall Goal**: To design a professional looking, friendly user experience for visitors on site that provides essential information on services available and easy access to submit user details.
+
+- **Visitor Goals**: 
+    - Understand quickly what the academy offers and who it is for.
+    - Find out which lessons are available and submit contact details with minimal effort.
+    - Find contact details and social media links of academy easily.
+
+- **Business Goals**: 
+    - Encourage visitors to browse facilities and lessons.
+    - Make contact details and social links easy accessible to encourage conversion.
+    - Convert traffic into data submissions/enquiries easily.
+
+- **Target Audience**: 
+    - Beginners, intermediate or advanced skillset users. 
+    - Anyone looking to improve or begin their journey into the sport. 
+    - No age limit for visitors - contact with traditional avenues (Phone, email) or social media links.
