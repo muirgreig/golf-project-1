@@ -49,4 +49,6 @@ I used Google fonts site to obtain the 2 sources required for the text on all pa
 ### Colour Scheme
 The palette comes from the greens and blues of the course photography of hero page and the logo used on site and is stored as CSS variables. An additional darker blue I used to highlight engagement of book CTAs on pages. 
 
+![Colour](readme-assets/Colours.png)
+
 ### Additional goals
