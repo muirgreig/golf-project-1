@@ -60,9 +60,11 @@ The palette colours derive from the shades of greens and colours on the course p
 
 **Shared across all pages**:
 - Top social links bar on tablet size devices and upwards is shown at top of the page and aligned right so it is short cursor journey from navigation menu elements. Hidden on small screens.
+![Top-Social bar](readme-assets/Top-social.png)
 - Nav bar contains logo and academy name on left with links menu on right and book now button. On smaller screens it collapses into hamburger menu and title disappears. 
-- Traditional contact information at bottom of screen, displayed just about the footer.
-- Sticky footer contains socil links also, alsways sits at bottom of page and appears on all device sizes. 
+![Navigation bar](readme-assets/nav-bar.png)
+- Traditional contact information at bottom of screen, displayed just above the footer.
+- Sticky footer contains social links also, alsways sits at bottom of page and appears on all device sizes. 
 
 
 
