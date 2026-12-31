@@ -69,11 +69,15 @@ The palette colours derive from the shades of greens and colours on the course p
 
 **Homepage**:
 - The index page carries a hero image to welcome users to the site that provides an accommodating feel that alludes to the subject of the site.
+- Directly below the hero image is the about section that expands further of what the site is built for. A short synopsis is displayed to provide the user of key details on the academy and traffic driver CTA button to booking form. 
+![index synopsis](readme-assets/index-about.png)
 
+- Facilities section utilises responsive Bootstrap cards to outline what user facilities can be accessed.
+    - Each card has an image at the top, a title, a short description and a final line of any limitations related to the subject.
+    - All cards follow the same format to keep consistency and aesthetic appeal.
+![Facilities](readme-assets/Facilities.png)
 
-
-
-
+**Lessons Page**:
 
 
 
