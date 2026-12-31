@@ -71,6 +71,7 @@ h1, h2 {
 /* Navbar */
 #navbar-logo {
     max-height: 40px;
+    max-width: 100%;
 }
 
 .nav-link {
