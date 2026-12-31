@@ -67,7 +67,8 @@ The palette colours derive from the shades of greens and colours on the course p
 - Sticky footer contains social links also, alsways sits at bottom of page and appears on all device sizes. 
 ![Contact-footer](readme-assets/contact:footer.png)
 
-
+**Homepage**:
+- The index page carries a hero image to welcome users to the site that provides an accommodating feel that alludes to the subject of the site.
 
 
 
