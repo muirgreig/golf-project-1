@@ -99,6 +99,22 @@ The palette colours derive from the shades of greens and colours on the course p
 
 
 
+
+### Technologies Used
+- **HTML5**: Web page structure and content framework.
+- **CSS**: Custom styling, CSS variables.
+- **Bootstrap 5.3**: Templates used for grids, cards, navigation bar and form components. 
+- **Google Fonts**: Used to source primary/secondary fonts.
+- **Font Awesome**: Used to source social and contact icons.
+- **Balsamic**: Used to create wireframe images.
+- **favicons**: Used to source icons.
+- **Balsamic**: Used to create wireframe images.
+- **Git/GitHub**: Git used to track versions and changes. Hub used to host code and deploy pages.
+- **Visual Studio Code**: Web development environment used to create site.
+
+
+
+
 ### Additional goals
 - Lesson page extra: Each book now button on individual cards will take you to the booking page with that lesson already highlighted in drop-down menu that would improve efficiency.
 - Coaches page: A page identifying coaches associated with academy and their experience.
