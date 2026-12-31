@@ -86,9 +86,15 @@ The palette colours derive from the shades of greens and colours on the course p
 ![Lessons](readme-assets/Lessons.png)
 
 **Booking Page**:
-- The booking page includes a Bootstrap form that allows users to submit information regarding a lesson they are interested in. All data points are required. 
+- The booking page includes a Bootstrap form with instructions that allows users to submit information regarding a lesson they are interested in. All data points are required. 
     - Form includes drop down menu for lessons and calendar for date to be selected. 
+![Booking](readme-assets/booking-ss.png)
 
+**Success Page**:
+- This page is used to provide feedback to user of successful admission of booking/data. 
+    - A Thank you message is returned with a further description of the next steps for the user. 
+    - A homepage buttin is displayed to return user to index page.
+![Success](readme-assets/success.png)
 
 
 
