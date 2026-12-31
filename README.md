@@ -78,7 +78,12 @@ The palette colours derive from the shades of greens and colours on the course p
 ![Facilities](readme-assets/Facilities.png)
 
 **Lessons Page**:
+- The lessons page follows a similar layout to the homepage with hero image at the top, a description section and card section. 
+    - The intro section describes the breakdown of 4 pillar coaching programme and years experience of coaches available. A generic Google maps image of Edinburgh was added to bring a more engaging flow.
+![Offer](readme-assets/offer.png)
 
+    - The 4 cards each provide a clear description of lessons available that can help with your golf game with CTA buttons that leads to booking form. 
+![Lessons](readme-assets/Lessons.png)
 
 
 
