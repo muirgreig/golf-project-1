@@ -158,7 +158,6 @@ The palette colours derive from the shades of greens and colours on the course p
 - **Bootstrap 5.3**: Templates used for grids, cards, navigation bar and form components. 
 - **Google Fonts**: Used to source primary/secondary fonts.
 - **Font Awesome**: Used to source social and contact icons.
-- **Balsamic**: Used to create wireframe images.
 - **favicons**: Used to source icons.
 - **figma**: Used to create wireframe images.
 - **Git/GitHub**: Git used to track versions and changes. Hub used to host code and deploy pages.
