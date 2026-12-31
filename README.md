@@ -85,7 +85,9 @@ The palette colours derive from the shades of greens and colours on the course p
     - The 4 cards each provide a clear description of lessons available that can help with your golf game with CTA buttons that leads to booking form. 
 ![Lessons](readme-assets/Lessons.png)
 
-
+**Booking Page**:
+- The booking page includes a Bootstrap form that allows users to submit information regarding a lesson they are interested in. All data points are required. 
+    - Form includes drop down menu for lessons and calendar for date to be selected. 
 
 
 
