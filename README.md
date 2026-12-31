@@ -7,6 +7,9 @@ Fairmile Golf Academy is a fully responsive website designed for golfers of all 
 
 Intention of the website is to have a fluid and clear UX, showing visitors the facilities available for potential users, the different types of lessons on offer and driving traffic to the booking enquiry page for users to then submit contact data. 
 
+### Contents
+
+
 ### Design
 Overall design for the website is to be completly responsive across all devices presenting a professional and welcoming online experience. With simplicity in mind the site is desigened to ensure users can understand exactly whats on offer and drive traffic to booking page within a 3 click limit after arriving on site, no matter what area/page they are on. The emphasis on light green colours to accompany the effect of being on a golf course with all CTA points (book now) to change to encourage engagement.
 
@@ -37,6 +40,39 @@ Overall design for the website is to be completly responsive across all devices 
     - As a potential customer I want to be able to access and fill in booking form on all devices. 
 
 ### Wireframes
+I used Figma platform to create the wireframe images for this website. Approaching the mobile view first as instructed I ensured each view was responsive as the dimensions of the devices increased.
+
+1. #### Homepage
+
+     <details><summary>Click to view wireframes</em></summary>
+
+    ![Home Page Wireframes](readme-assets/Home-wireframes.jpeg)
+
+    </details>
+
+2. #### Lessons page
+
+     <details><summary>Click to view wireframes</em></summary>
+
+    ![Home Page Wireframes](readme-assets/Lessons-wireframes.jpeg)
+
+    </details>
+
+3. #### Booking page
+
+     <details><summary>Click to view wireframes</em></summary>
+
+    ![Home Page Wireframes](readme-assets/Booking-wireframes.jpeg)
+
+    </details>
+
+4. #### Success page
+
+     <details><summary>Click to view wireframes</em></summary>
+
+    ![Home Page Wireframes](readme-assets/Success-wireframes.jpeg)
+
+    </details>
 
 
 ### Typography
@@ -108,15 +144,17 @@ The palette colours derive from the shades of greens and colours on the course p
 - **Font Awesome**: Used to source social and contact icons.
 - **Balsamic**: Used to create wireframe images.
 - **favicons**: Used to source icons.
-- **Balsamic**: Used to create wireframe images.
+- **figma**: Used to create wireframe images.
 - **Git/GitHub**: Git used to track versions and changes. Hub used to host code and deploy pages.
 - **Visual Studio Code**: Web development environment used to create site.
 
 
-
+### Testing
 
 ### Additional goals
 - Lesson page extra: Each book now button on individual cards will take you to the booking page with that lesson already highlighted in drop-down menu that would improve efficiency.
 - Coaches page: A page identifying coaches associated with academy and their experience.
+- Pricing page for each lesson type.
+- Online calendar showing available lesson slots.
 - Gallery/video page : A page dedicated to action shots of lessons and video of the academy centre.
 - Testimonials: Page dedicated to customers and their experiences.
