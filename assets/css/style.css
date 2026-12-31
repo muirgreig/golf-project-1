@@ -10,6 +10,7 @@
 /* Font-Colours */
 /* Dark Green: #4c591c, rgb(76, 89, 28) , hsl(73, 52, 23%); Colour */
 /* Light Green: #b8b55c, rgb(184, 181, 92); , hsl(58, 39%, 54%) Colour */
+/* Button Green: ##2b330d, rgb(43, 51, 13); , hsl(73°, 59%, 13%) Colour */
 
 /* CSS Variables */
 :root {
@@ -45,12 +46,12 @@ h1, h2 {
 /* Button Styles */
 .btn-primary {
   background-color: var(--primary-color);
-  color: blue;
+  color: #2b330d;
 }
 
 .custom-button {
     background-color: var(--primary-color);
-    color: blue;
+    color: #2b330d;
 }
 
 /* Social Media Links */
