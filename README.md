@@ -7,32 +7,48 @@ Fairmile Golf Academy is a fully responsive website designed for golfers of all 
 
 Intention of the website is to have a fluid and clear UX, showing visitors the facilities available for potential users, the different types of lessons on offer and driving traffic to the booking enquiry page for users to then submit contact data. 
 
-### Contents
+### Table of Contents
+1. [Design](#design)
+    - [Objectives and Planning](#objectives-and-planning)
+    - [User Stories](#user-stories)
+    - [Wireframes](#wireframes)
+    - [Typography](#typography)
+    - [Colour Scheme](#colour-scheme)
 
+2. [Features](#features)
+    - [Shared](#shared)
+    - [Homepage](#homepage)
+    - [Lessons page](#lessons-page)
+    - [Booking page](#booking-page)
+    - [Success page](#success-page)
+
+3. [Technologies Used](#technologies-used)
+
+4. [Testing](#testing)
 
 ### Design
 Overall design for the website is to be completly responsive across all devices presenting a professional and welcoming online experience. With simplicity in mind the site is desigened to ensure users can understand exactly whats on offer and drive traffic to booking page within a 3 click limit after arriving on site, no matter what area/page they are on. The emphasis on light green colours to accompany the effect of being on a golf course with all CTA points (book now) to change to encourage engagement.
 
-1. Design and Planning-
+1. ### Objectives and Planning
 
-- **Overall Goal**: To design a professional looking, friendly user experience for visitors on site that provides essential information on services available and easy access to submit user details.
+  - **Overall Goal**: To design a professional looking, friendly user experience for visitors on site that provides essential information on services available and easy access to submit user details.
 
-- **Visitor Goals**: 
+ - **Visitor Goals**: 
     - Understand quickly what the academy offers and who it is for.
     - Find out which lessons are available and submit contact details with minimal effort.
     - Find contact details and social media links of academy easily.
 
-- **Business Goals**: 
+ - **Business Goals**: 
     - Encourage visitors to browse facilities and lessons.
     - Make contact details and social links easy accessible to encourage conversion.
     - Convert traffic into data booking submissions/enquiries easily.
 
-- **Target Audience**: 
+ - **Target Audience**: 
     - Beginners, intermediate or advanced skillset users. 
     - Anyone looking to improve or begin their journey into the sport. 
     - No target age limit for visitors - contact to cater for all with traditional avenues (Phone, email) or social media links.
 
-2. User Stories:
+2. ### User Stories:
     - As a visitor I want to be able to find information about what the academy is and who it relates to. 
     - As a visitor I want to be able to find key details of facilities on offer and types of lessons available.
     - As a visitor I want to be able to find every type of contact information easily.
@@ -151,6 +167,10 @@ The palette colours derive from the shades of greens and colours on the course p
 
 ### Testing
 
+### Bugs
+
+### Deployment
+
 ### Additional goals
 - Lesson page extra: Each book now button on individual cards will take you to the booking page with that lesson already highlighted in drop-down menu that would improve efficiency.
 - Coaches page: A page identifying coaches associated with academy and their experience.
@@ -158,3 +178,5 @@ The palette colours derive from the shades of greens and colours on the course p
 - Online calendar showing available lesson slots.
 - Gallery/video page : A page dedicated to action shots of lessons and video of the academy centre.
 - Testimonials: Page dedicated to customers and their experiences.
+
+### Credits
