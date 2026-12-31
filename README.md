@@ -170,6 +170,15 @@ The palette colours derive from the shades of greens and colours on the course p
 ### Bugs
 
 ### Deployment
+The site is deployed with GitHub Pages:
+1. Open the repository on GitHub.
+2. Go to Settings > Pages.
+3. Under Build and deployment, set Source to Deploy from a branch.
+4. Choose the main branch and the / (root) folder, then click Save.
+5. After a minute or two, the site is live at https://muirgreig.github.io/golf-project-1/
+
+
+
 
 ### Additional goals
 - Lesson page extra: Each book now button on individual cards will take you to the booking page with that lesson already highlighted in drop-down menu that would improve efficiency.
